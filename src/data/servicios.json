@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "nombre": "Consulta Médica General",
+    "categoria": "Salud",
+    "duracion": 30,
+    "cupos": 5,
+    "imagen": "https://images.unsplash.com/photo-1580281657521-7c6d1a1d1b7c"
+  },
+  {
+    "id": 2,
+    "nombre": "Odontología",
+    "categoria": "Salud",
+    "duracion": 45,
+    "cupos": 3,
+    "imagen": "https://images.unsplash.com/photo-1588776814546-1c3d43f5b3c4"
+  },
+  {
+    "id": 3,
+    "nombre": "Atención Psicológica",
+    "categoria": "Salud",
+    "duracion": 60,
+    "cupos": 2,
+    "imagen": "https://images.unsplash.com/photo-1559757175-5700dde675bc"
+  },
+
+  {
+    "id": 4,
+    "nombre": "Asesoría Legal",
+    "categoria": "Legal",
+    "duracion": 40,
+    "cupos": 4,
+    "imagen": "https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1"
+  },
+  {
+    "id": 5,
+    "nombre": "Trámite Notarial",
+    "categoria": "Legal",
+    "duracion": 25,
+    "cupos": 0,
+    "imagen": "https://images.unsplash.com/photo-1605379399642-870262d3d051"
+  },
+
+  {
+    "id": 6,
+    "nombre": "Soporte Técnico",
+    "categoria": "Tecnología",
+    "duracion": 30,
+    "cupos": 6,
+    "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475"
+  },
+  {
+    "id": 7,
+    "nombre": "Instalación de Software",
+    "categoria": "Tecnología",
+    "duracion": 50,
+    "cupos": 3,
+    "imagen": "https://images.unsplash.com/photo-1581090700227-1e37b190418e"
+  },
+
+  {
+    "id": 8,
+    "nombre": "Asesoría Académica",
+    "categoria": "Educación",
+    "duracion": 45,
+    "cupos": 5,
+    "imagen": "https://images.unsplash.com/photo-1523240795612-9a054b0db644"
+  },
+  {
+    "id": 9,
+    "nombre": "Tutoría de Programación",
+    "categoria": "Educación",
+    "duracion": 60,
+    "cupos": 4,
+    "imagen": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+  },
+
+  {
+    "id": 10,
+    "nombre": "Atención al Cliente",
+    "categoria": "Administrativo",
+    "duracion": 20,
+    "cupos": 8,
+    "imagen": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+  }
+]
